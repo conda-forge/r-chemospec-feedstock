@@ -3,7 +3,7 @@
 
 package:
   name: r-chemospec
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 443cd7ce3d100e23122c6130ffb323adb453ed88aaabdfaa711f2b97b872f1cc
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
